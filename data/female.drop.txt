@@ -1,0 +1,11 @@
+scaffold_20
+scaffold_22
+scaffold_25
+scaffold_26
+scaffold_30
+scaffold_32
+scaffold_46
+scaffold_51
+scaffold_71
+scaffold_72
+scaffold_73
